@@ -1,0 +1,35 @@
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Todo (Vanilla JS) - MVC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<h2>Todo List</h2>
+
+
+<div style="margin-bottom:10px">
+<input id="searchInput" type="text" placeholder="Search todos..." oninput="onSearchTodo(event)" />
+</div>
+
+
+<header>
+<input id="newTodoInput" type="text" placeholder="Add new todo and press Add" />
+<button id="addBtn" onclick="onAddTodo()">Add</button>
+</header>
+
+
+<div>
+<ul id="todoList"></ul>
+<p id="emptyMsg" class="muted small">No todos yet.</p>
+</div>
+</div>
+
+
+<script src="MVC script/model.js"></script>
+<script src="MVC script/view.js"></script>
+<script src="MVC script/controller.js"></script>
+</body>
+</html>
